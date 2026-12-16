@@ -1,0 +1,43 @@
+LA BÓVEDA DEL ACTIVO FIJO — JUEGO WEB DE 4 EQUIPOS
+====================================================
+VERSIÓN CORREGIDA — MISMAS 30 PREGUNTAS PARA TODOS
+
+¿QUÉ HACE EL JUEGO?
+- Cuatro equipos se registran con cualquier nombre; el grupo expositor no participa.
+- Todos los equipos responden EXACTAMENTE las mismas 30 preguntas del documento de trabajo
+  (T01 a T10 y A01 a A20), pero el sistema mezcla automáticamente el ORDEN de las
+  preguntas y de sus tres alternativas para cada equipo.
+- La persona organizadora inicia el mismo cronómetro de 10 minutos para los cuatro.
+- Clasificación: cantidad de preguntas respondidas. Los aciertos se muestran para
+  aprendizaje, pero NO desempatan.
+- Si dos o más equipos empatan en primer lugar, TODOS son ganadores y reciben premio.
+- El podio se revela cuando se cumplen los 10 minutos o se pulsa Terminar.
+- Estética retro verde, crema, verde menta, amarillo, coral y lavanda, como las diapositivas.
+
+PARA EJECUTAR EN TU COMPUTADORA
+1) Instalar Python 3.10+.
+2) En esta carpeta ejecutar: pip install -r requirements.txt
+3) Definir una clave privada: ADMIN_PIN=8529 (en Windows PowerShell:
+   $env:ADMIN_PIN='8529'; en CMD: set ADMIN_PIN=8529).
+4) Ejecutar: python app.py
+5) Organizador: http://localhost:8000/admin
+6) Participantes: http://localhost:8000/
+
+PARA QUE PUEDAN ENTRAR LOS 4 GRUPOS DESDE SUS CELULARES
+Debes publicar esta carpeta como un servicio web Python con HTTPS, por ejemplo
+con Render/Railway/Fly/VPS. render.yaml contiene una configuración inicial.
+Cuando se publique, comparte la URL / en la última diapositiva de Canva y
+proyecta /admin, que muestra la URL y su QR. La app NO está publicada todavía:
+no existe un enlace web público en este ZIP.
+
+PRUEBA ANTES DE CLASE: entra con cuatro nombres distintos, inicia la partida,
+revisa que los equipos vean órdenes diferentes y que al finalizar se genere
+un podio con empates reconocidos. Utiliza el botón Reiniciar antes de presentar.
+
+NOTAS TÉCNICAS
+- Requiere un solo servidor accesible para que el cronómetro y puntuaciones
+  estén sincronizados; no basta con abrir el HTML local desde el celular.
+- La persistencia es SQLite. Para el evento evita reinicios/redeploys o utiliza
+  un disco persistente; en alojamiento gratuito el disco suele ser efímero.
+- ADMIN_PIN se debe cambiar antes de publicar.
+- El QR se genera internamente por el servidor: /qr.png y apunta a la URL actual del juego.

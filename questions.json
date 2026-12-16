@@ -1,0 +1,362 @@
+[
+  {
+    "id": "T01",
+    "q": "¿Qué se entiende por propiedad, planta y equipo (PPE)?",
+    "opts": [
+      "Activo tangible de uso durante más de un período",
+      "Activo adquirido para revender de inmediato",
+      "Todo gasto administrativo"
+    ],
+    "a": 0,
+    "why": "Activo tangible destinado a operaciones o administración y esperado para más de un período.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "T02",
+    "q": "¿Cuándo se reconoce inicialmente un activo fijo?",
+    "opts": [
+      "Cuando sean probables beneficios futuros y el costo sea medible fiablemente",
+      "Solo cuando se pague en efectivo",
+      "Únicamente cuando se venda"
+    ],
+    "a": 0,
+    "why": "Cuando sea probable obtener beneficios económicos futuros y su costo pueda medirse fiablemente.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "T03",
+    "q": "¿Qué componentes pueden integrar el costo inicial?",
+    "opts": [
+      "Precio y costos necesarios para dejarlo listo para su uso",
+      "Publicidad y multas",
+      "Solo el precio antes de transporte"
+    ],
+    "a": 0,
+    "why": "Precio de adquisición y costos directamente atribuibles a ponerlo en uso; cuando aplica, desmantelamiento estimado.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "T04",
+    "q": "¿Qué es la depreciación?",
+    "opts": [
+      "Distribución sistemática del importe depreciable durante la vida útil",
+      "Pago anual para comprar otro activo",
+      "Revalorización automática del activo"
+    ],
+    "a": 0,
+    "why": "Distribución sistemática del importe depreciable durante la vida útil.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "T05",
+    "q": "¿Cómo se calcula el valor neto en libros (VNL)?",
+    "opts": [
+      "Costo menos depreciación y deterioro acumulados",
+      "Costo más ventas netas",
+      "Precio de compra menos cuentas por pagar"
+    ],
+    "a": 0,
+    "why": "Costo menos depreciación y deterioro acumulados.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "T06",
+    "q": "¿Qué es el valor residual?",
+    "opts": [
+      "Importe neto estimado que se recuperará al disponer del activo al final de su vida útil",
+      "Interés pagado por el préstamo",
+      "Costo de mantenimiento anual"
+    ],
+    "a": 0,
+    "why": "Importe estimado neto recuperable mediante disposición al final de la vida útil.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "T07",
+    "q": "¿En qué momento comienza la depreciación?",
+    "opts": [
+      "Cuando el activo está disponible para su uso",
+      "Solo después de la primera venta",
+      "Cuando termina su garantía"
+    ],
+    "a": 0,
+    "why": "Cuando se encuentra disponible para su uso.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "T08",
+    "q": "¿Qué diferencia existe entre mantenimiento y mejora?",
+    "opts": [
+      "Mantenimiento rutinario suele ser gasto; mejora reconocible puede capitalizarse",
+      "Ambos son siempre activos",
+      "Ambos son siempre ingresos"
+    ],
+    "a": 0,
+    "why": "Mantenimiento habitual: gasto; mejora que cumple reconocimiento: mayor valor del activo.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "T09",
+    "q": "¿Qué significa disposición o baja de un activo?",
+    "opts": [
+      "Dar de baja el costo y la depreciación acumulada por venta o retiro",
+      "Aumentar automáticamente el costo",
+      "Solo registrar la entrada de banco y conservar el activo"
+    ],
+    "a": 0,
+    "why": "Retiro contable del costo y depreciación acumulada al venderlo o dejar de obtener beneficios.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "T10",
+    "q": "¿Qué es un superávit por revalúo?",
+    "opts": [
+      "Incremento de revalúo acumulado en el patrimonio, sujeto a reglas específicas",
+      "Efectivo recibido por revalorar",
+      "Descuento de proveedores"
+    ],
+    "a": 0,
+    "why": "Incremento acumulado en patrimonio, normalmente reconocido en otro resultado integral, con excepciones.",
+    "cat": "Teoría"
+  },
+  {
+    "id": "A01",
+    "q": "Máquina: costo Bs 40.000, residual Bs 4.000, vida 6 años. ¿Depreciación anual?",
+    "opts": [
+      "Bs 6.000",
+      "Bs 6.667",
+      "Bs 7.333"
+    ],
+    "a": 0,
+    "why": "Bs 6.000 = (40.000 − 4.000)/6.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A02",
+    "q": "Para la máquina anterior, ¿VNL después de dos años?",
+    "opts": [
+      "Bs 28.000",
+      "Bs 34.000",
+      "Bs 24.000"
+    ],
+    "a": 0,
+    "why": "Bs 28.000 = 40.000 − (6.000 × 2).",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A03",
+    "q": "Vehículo: costo Bs 30.000, tasa 20% anual sobre costo. ¿Gasto de un año completo?",
+    "opts": [
+      "Bs 6.000",
+      "Bs 5.000",
+      "Bs 7.500"
+    ],
+    "a": 0,
+    "why": "Bs 6.000 = 30.000 × 20%.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A04",
+    "q": "Equipo disponible el 1 de julio: Bs 24.000, residual 0 y vida 4 años. ¿Depreciación del primer año?",
+    "opts": [
+      "Bs 3.000",
+      "Bs 6.000",
+      "Bs 12.000"
+    ],
+    "a": 0,
+    "why": "Bs 3.000 = 24.000/4 × 6/12.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A05",
+    "q": "Maquinaria de Bs 50.000, acumulada Bs 18.000. ¿VNL?",
+    "opts": [
+      "Bs 32.000",
+      "Bs 68.000",
+      "Bs 18.000"
+    ],
+    "a": 0,
+    "why": "Bs 32.000 = 50.000 − 18.000.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A06",
+    "q": "Se vende por Bs 35.000 la maquinaria anterior. ¿Resultado contable?",
+    "opts": [
+      "Ganancia Bs 3.000",
+      "Pérdida Bs 3.000",
+      "Ganancia Bs 17.000"
+    ],
+    "a": 0,
+    "why": "Ganancia Bs 3.000 = 35.000 − 32.000.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A07",
+    "q": "Costo Bs 25.000, acumulada Bs 19.000, precio de venta Bs 4.000. ¿Ganancia o pérdida?",
+    "opts": [
+      "Pérdida Bs 2.000",
+      "Ganancia Bs 2.000",
+      "Pérdida Bs 21.000"
+    ],
+    "a": 0,
+    "why": "Pérdida Bs 2.000: VNL 6.000 y venta 4.000.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A08",
+    "q": "Reparación rutinaria de motor por Bs 600: ¿activo o gasto?",
+    "opts": [
+      "Gasto de mantenimiento",
+      "Activo no corriente nuevo",
+      "Superávit por revalúo"
+    ],
+    "a": 0,
+    "why": "Gasto de reparación Bs 600.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A09",
+    "q": "Mejora de Bs 8.000 aumenta capacidad y cumple reconocimiento: ¿activo o gasto?",
+    "opts": [
+      "Capitalizar Bs 8.000 si cumple los criterios",
+      "Siempre registrarlo como gasto de sueldos",
+      "Reconocer un ingreso de Bs 8.000"
+    ],
+    "a": 0,
+    "why": "Se capitaliza Bs 8.000 si cumple los criterios aplicables.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A10",
+    "q": "Transporte para instalar maquinaria por Bs 1.200: ¿se capitaliza?",
+    "opts": [
+      "Sí, si es directamente atribuible a ponerla lista para uso",
+      "No; nunca se capitaliza transporte",
+      "Solo si es un terreno"
+    ],
+    "a": 0,
+    "why": "Sí, si es directamente atribuible a poner la maquinaria en condiciones de uso.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A11",
+    "q": "Depreciación anual de Bs 5.000: escribe el asiento Debe/Haber.",
+    "opts": [
+      "Debe gasto depreciación 5.000 / Haber depreciación acumulada 5.000",
+      "Debe banco 5.000 / Haber gasto depreciación 5.000",
+      "Debe activo fijo 5.000 / Haber capital 5.000"
+    ],
+    "a": 0,
+    "why": "Debe Gasto depreciación 5.000; Haber Depreciación acumulada 5.000.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A12",
+    "q": "Máquina con costo Bs 60.000, acumulada Bs 45.000 y venta Bs 20.000: ¿resultado?",
+    "opts": [
+      "Ganancia Bs 5.000",
+      "Pérdida Bs 5.000",
+      "Ganancia Bs 20.000"
+    ],
+    "a": 0,
+    "why": "Ganancia Bs 5.000: VNL 15.000 y venta 20.000.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A13",
+    "q": "Activo con VNL Bs 80.000 se revalúa a Bs 92.000, sin bajas anteriores: ¿incremento?",
+    "opts": [
+      "Incremento Bs 12.000 (caso general: ORI / superávit)",
+      "Disminución Bs 12.000",
+      "Ingreso de efectivo Bs 12.000"
+    ],
+    "a": 0,
+    "why": "Incremento Bs 12.000, generalmente a ORI/superávit de revalúo.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A14",
+    "q": "Tras revalúo: Bs 92.000, residual Bs 2.000, vida restante 9 años: ¿depreciación anual?",
+    "opts": [
+      "Bs 10.000",
+      "Bs 10.222",
+      "Bs 9.000"
+    ],
+    "a": 0,
+    "why": "Bs 10.000 = (92.000 − 2.000)/9.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A15",
+    "q": "Terreno con vida útil ilimitada: ¿se deprecia normalmente?",
+    "opts": [
+      "No, normalmente no se deprecia",
+      "Sí, 10% anual en todos los casos",
+      "Solo si se vende"
+    ],
+    "a": 0,
+    "why": "No, normalmente no se deprecia.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A16",
+    "q": "Máquina disponible en diciembre, aunque no se usa todavía: ¿se deprecia?",
+    "opts": [
+      "Sí, desde que está disponible para uso",
+      "No, hasta que se use por primera vez",
+      "No, porque es diciembre"
+    ],
+    "a": 0,
+    "why": "Sí, desde que está disponible para su uso.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A17",
+    "q": "Equipo de Bs 40.000, residual cero, vida 10 años: se reconocen Bs 10.000 al año. ¿Correcto?",
+    "opts": [
+      "No, corresponde Bs 4.000 anuales",
+      "Sí, Bs 10.000 anuales",
+      "No, corresponde Bs 2.000 anuales"
+    ],
+    "a": 0,
+    "why": "No; corresponde Bs 4.000 anuales por línea recta.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A18",
+    "q": "Activo vendido por Bs 9.000 con VNL Bs 12.000: ¿impacto?",
+    "opts": [
+      "Pérdida Bs 3.000 en resultados",
+      "Ganancia Bs 3.000 en patrimonio",
+      "No se registra ningún resultado"
+    ],
+    "a": 0,
+    "why": "Pérdida de Bs 3.000, reconocida en resultados.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A19",
+    "q": "Al revaluar un activo, ¿se consideran los demás de la misma clase?",
+    "opts": [
+      "Sí, se aplica a la clase pertinente de activos",
+      "Solo al activo de mayor valor",
+      "Se aplica a cuentas por cobrar"
+    ],
+    "a": 0,
+    "why": "Sí; la revalorización abarca toda la clase bajo ese modelo.",
+    "cat": "Aplicación"
+  },
+  {
+    "id": "A20",
+    "q": "¿Dónde aparece el gasto depreciación y dónde la depreciación acumulada?",
+    "opts": [
+      "Gasto en ER (o costo de otro activo cuando corresponda); acumulada corrige el activo en BG",
+      "Ambos se presentan solo en el SOCE",
+      "Depreciación acumulada es siempre un pasivo corriente"
+    ],
+    "a": 0,
+    "why": "Gasto en ER (o costo de otro activo si corresponde); depreciación acumulada como correctora del activo en BG.",
+    "cat": "Aplicación"
+  }
+]

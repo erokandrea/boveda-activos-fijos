@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: boveda-activos-fijos
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: ADMIN_PIN
+        generateValue: true
+      - key: PYTHON_VERSION
+        value: 3.11.11

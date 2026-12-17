@@ -4,9 +4,7 @@ Run: python app.py ; Python 3.10+ with fastapi + uvicorn.
 import os,json,sqlite3,secrets,time,random
 from pathlib import Path
 from fastapi import FastAPI,Request,HTTPException
-from fastapi.responses import HTMLResponse,JSONResponse,Response
-from io import BytesIO
-import qrcode
+from fastapi.responses import HTMLResponse,JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel,Field
 from typing import Optional
@@ -34,7 +32,8 @@ for slot in 'ABCD':
     DECKS[slot]=deck
 assert len(BANK)==30 and all(len(d)==30 for d in DECKS.values())
 assert all({q['id'] for q in d}=={q['id'] for q in BANK} for d in DECKS.values())
-app.mount('/static',StaticFiles(directory=str(ROOT/'static')),name='static')
+STATIC_DIR=ROOT/'static' if (ROOT/'static').is_dir() else ROOT
+app.mount('/static',StaticFiles(directory=str(STATIC_DIR)),name='static')
 def conn():
  c=sqlite3.connect(DB,timeout=20,isolation_level=None);c.row_factory=sqlite3.Row;c.execute('PRAGMA journal_mode=WAL');return c
 def initialize():
@@ -61,18 +60,9 @@ def team_summary(c):
   team['winner']=team['place']==1
  return result
 @app.get('/',response_class=HTMLResponse)
-def index():return (ROOT/'static'/'index.html').read_text(encoding='utf-8')
-@app.get('/qr.png')
-def qr_png(request: Request):
-    # The actual public host is determined from the request when deployed.
-    public_base = str(request.base_url).rstrip('/') + '/'
-    img = qrcode.make(public_base, box_size=12, border=3)
-    out = BytesIO()
-    img.save(out, format='PNG')
-    return Response(out.getvalue(), media_type='image/png', headers={'Cache-Control': 'no-store'})
-
+def index():return (STATIC_DIR/'index.html').read_text(encoding='utf-8')
 @app.get('/admin',response_class=HTMLResponse)
-def admin():return (ROOT/'static'/'admin.html').read_text(encoding='utf-8')
+def admin():return (STATIC_DIR/'admin.html').read_text(encoding='utf-8')
 @app.get('/api/state')
 def get_state():
  with conn() as c:
